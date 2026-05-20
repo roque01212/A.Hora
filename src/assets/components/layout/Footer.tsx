@@ -75,10 +75,6 @@ export const Footer = () => {
           <div>
             <h3 className="text-md font-bold  tracking-wide ">Seguinos</h3>
 
-            <p className="mt-5 text-md leading-6 text-white/70">
-              Conocé novedades, avances de la aplicación y contenido de salud.
-            </p>
-
             <div className="mt-5 flex gap-3">
               <a
                 href="#"
